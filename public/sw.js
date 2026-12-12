@@ -1,4 +1,4 @@
-const CACHE_NAME = "offline-notes-lab-v3";
+const CACHE_NAME = "offline-notes-lab-v4";
 
 const APP_SHELL = [
   "/",
